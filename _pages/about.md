@@ -16,15 +16,10 @@ social: true  # includes social icons at the bottom of the page
 
 **If you are a student looking to get in touch, please see this [page for more details](/contact/).**
 
-I am an Assistant Professor of Computer Science at The University of Texas at Austin where I work on developing AI agents that can intelligently communicate and collaborate with people and each other.
-My work addresses three key problems:
-1. A central focus of my work is **multi-agent communication and collaboration**, which has led to work on multi-LLM multi-round discussions/debates, distilling multi-agent behavior, pragmatic/verbalized uncertainty, and persuasion. 
-2. Agents must be **grounded to the world through their inputs and actions**: another line of my work covers multimodal grounding and converting language to action through semantic parsing, text-to-code, and learning abstractions and skills. 
-3. Developing safe and robust agents means **handling uncertainty, ambiguity, and underspecification**. As we scale up tasks, underspecification and ambiguity will become increasingly relevant, especially when predicting actions/grounding to the world.
-My work covers calibration and uncertainty especially in connection with implicit phenomena such as vagueness, underspecification, and ambiguity. 
-While I've mostly explored these topics through a linguistic lens, I am interested in their importance to intelligence more broadly.
+I am an Assistant Professor of Computer Science at The University of Texas at Austin where I lead the [Grounded Intelligence through Communication (GInCo) Lab](https://gincolab.github.io), working on developing AI agents that can intelligently communicate and collaborate with people and each other.
 
-Concretely, some of the main areas I've been publishing on recently are (click to expand):
+
+Some of the main areas we've been publishing on recently are (click to expand):
 
 <details class="research-area" markdown="1">
 <summary><strong>Uncertainty, Confidence Estimation, and Calibration</strong></summary>
