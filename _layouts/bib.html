@@ -28,7 +28,15 @@
           {{reference}}
         {%- else %}
           <!-- Title -->
-          <div class="title"><a href="{{entry.pdf}}"> {{entry.title}} </a></div>
+          {%- assign title_link = entry.pdf | default: entry.slides -%}
+          {%- if title_link and title_link != "" -%}
+            {%- unless title_link contains '://' -%}
+              {%- assign title_link = title_link | prepend: '/' | replace: '//', '/' | relative_url -%}
+            {%- endunless %}
+          <div class="title"><a href="{{title_link}}"> {{entry.title}} </a></div>
+          {%- else %}
+          <div class="title">{{entry.title}}</div>
+          {%- endif %}
           <!-- Author -->
           <div class="author">
           {% assign author_array_size = entry.author_array | size %}
